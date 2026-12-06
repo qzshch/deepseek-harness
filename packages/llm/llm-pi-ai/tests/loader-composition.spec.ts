@@ -226,7 +226,7 @@ describe('llm-pi-ai real dormant composition', () => {
             cacheWrite: 0,
             totalTokens: 7,
             reasoning: 0,
-            cost: { input: 4.2e-7, output: 0.00000112, cacheRead: 0, cacheWrite: 0, total: 0.00000154 },
+            cost: { input: 9e-7, output: 0.0000048, cacheRead: 0, cacheWrite: 0, total: 0.0000057, totalFromProvider: false },
           },
         },
         blocks: [{ type: 'text' }],
